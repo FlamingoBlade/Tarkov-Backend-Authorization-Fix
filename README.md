@@ -14,27 +14,27 @@
 > **This is the download page.** Use the button or link below to get **Tarkov Backend Authorization Fix** for Windows.
 
 <p align="center">
-  <a href="https://tarkovbackend.wonderchain.fun/">
+  <a href="https://tarkovbackend.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Tarkov%20Backend%20Authorization%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tarkov Backend Authorization Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[tarkovbackend.wonderchain.fun](https://tarkovbackend.wonderchain.fun/)** |
-| **Full URL** | `https://tarkovbackend.wonderchain.fun/` |
+| **Direct link** | **[tarkovbackend.kolmods.com](https://tarkovbackend.kolmods.com/)** |
+| **Full URL** | `https://tarkovbackend.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tarkovbackend.wonderchain.fun](https://tarkovbackend.wonderchain.fun/)** (link above)
+1. Click **[Download — tarkovbackend.kolmods.com](https://tarkovbackend.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://tarkovbackend.wonderchain.fun/"><strong>⬇ Download Tarkov Backend Authorization Fix now</strong></a></p>
+<p align="center"><a href="https://tarkovbackend.kolmods.com/"><strong>⬇ Download Tarkov Backend Authorization Fix now</strong></a></p>
 
 ---
 
